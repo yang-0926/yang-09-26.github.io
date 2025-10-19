@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生自我介绍</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #080808;
+            background-color: #ded9d9;
+        }
+        h1 {
+            text-align: center;
+            color: #195898;
+            border-bottom: 2px solid #75b9e7;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 0 30px;
+            background-color: #fff;
+        }
+        .info-table caption {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #2980b9;
+            text-align: left;
+        }
+        .info-table th, .info-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            vertical-align: middle;
+        }
+        .info-table th {
+            background-color: #f1f5f9;
+            width: 20%;
+            font-weight: 600;
+        }
+        /* 个人照片样式 */
+        .avatar {
+            width: 160px; /* 调整为合适宽度，保持比例 */
+            height: auto; /* 高度自动适配，避免变形 */
+            border-radius: 4px;
+            border: 1px solid #eee;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            
+        }
+        .section-box {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .section-title {
+            font-size: 1.1em;
+            color: #27ae60;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 3px solid #27ae60;
+        }
+        ol {
+            padding-left: 25px;
+            margin: 0;
+        }
+        ol li {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        .icon {
+            margin-right: 8px;
+            color: #e67e22;
+        }
+        .evaluation {
+            line-height: 1.8;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <h1>学生自我介绍</h1>
+
+    <!-- 基本信息表格（含个人照片） -->
+    <table class="info-table">
+        <caption>基本信息</caption>
+          <tr>
+            <th>姓名</th>
+            <td>杨雯雯</td>
+            <th>性别</th>
+            <td>女</td>
+            <td class="photo-cell" rowspan="6"  >
+                <div class="photo-placeholder" style="width: 120px; height: 200px;">
+                    <img src="image.jpg" alt="个人照片" class="avatar" style="width: 120px; height: 200px; object-fit: cover;">
+                </div>
+            </td> 
+        </tr>
+        <tr>
+        <th>出生日期</th>
+            <td>2006.11.16</td>
+            <th>政治面貌</th>
+            <td>共青团员</td>
+        </tr>
+       
+        
+        <tr>
+            <th>所在院校</th>
+            <td>鲁东大学</td>
+            <th>专业</th>
+            <td>计算机科学与技术</td>
+        </tr>
+        <tr>
+            <th>年级</th>
+            <td>大一</td>
+            <th>学号</th>
+            <td>20252200027</td>
+        </tr>
+        
+
+       
+        <tr>
+            <th>联系方式</th>
+            <td colspan="3">电话：18853531885 邮箱：1704007873@qq.com</td>
+        </tr>
+    </table>
+
+    <!-- 教育与项目经历 -->
+    <table class="info-table">
+        <caption>教育背景与项目经历</caption>
+        <tr>
+            <th rowspan="2">教育背景</th>
+            <td>时间</td>
+            <td colspan="2">学校/专业</td>
+        </tr>
+        <tr>
+            <td>2022-2025</td>
+            <td colspan="2">菏泽一中</td>
+        </tr>
+        <tr>
+            <th>项目经历</th>
+            <td colspan="3">
+                2025年软件杯大赛本科组<br>
+                感兴趣题目：智能无人艇仿真系统<br>
+                项目简述：利用无人艇完成海底作业，弥补人类无法亲自下到海底深处的遗憾，利用科技来刷新人类视野。
+            </td>
+        </tr>
+    </table>
+
+    <!-- 技能证书 -->
+    <div class="section-box">
+        <h3 class="section-title">技能证书</h3>
+        <ol>
+            <li><i class="fas fa-award icon"></i>计算机二级</li>
+            <li><i class="fas fa-award icon"></i>教师资格证</li>
+            <li><i class="fas fa-award icon"></i>英语四级</li>
+            <li><i class="fas fa-award icon"></i>普通话证</li>
+        </ol>
+    </div>
+
+    <!-- 兴趣爱好 -->
+    <div class="section-box">
+        <h3 class="section-title">兴趣爱好</h3>
+        <ol>
+            <li><i class="fas fa-heart icon"></i>听歌</li>
+            <li><i class="fas fa-heart icon"></i>练字</li>
+            <li><i class="fas fa-heart icon"></i>摄影</li>
+            <li><i class="fas fa-heart icon"></i>编程</li>
+        </ol>
+    </div>
+
+    <!-- 自我评价 -->
+    <div class="section-box">
+        <h3 class="section-title">自我评价</h3>
+        <div class="evaluation">
+            作为一名在读大学生，我始终以严谨的态度对待学业，勤奋刻苦，课上认真听讲，课下积极完成作业，对到不懂的问题善于想老师同学求助，进了做到学有所成，学有所用，积极跟随老师脚步。在学习过程中，我注重理论与实践结合，积极参与课程实验和课外科研项目，培养了较强的动手能力和问题解决能力，与老师积极沟通，在沟通中增长见识和才干，不断提升自我，不辜负自己。在团队合作中，我乐于倾听不同意见，善于沟通协调，大家一起努力，共同进步。在宿舍里积极团结同学，积极向上。生活中，我性格开朗，乐于助人，积极参与志愿服务活动，锻炼了社会责任感，增强了责任心。未来，我将继续保持学习热情，不断学习专业知识，提升专业素养，努力成为一名对社会有贡献的人才。
+        </div>
+    </div>
+</body>
+</html>
